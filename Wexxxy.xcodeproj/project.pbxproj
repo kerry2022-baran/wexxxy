@@ -35,7 +35,7 @@
 		C10000000000000000000001 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 /* End PBXFrameworksBuildPhase section */
 /* Begin PBXGroup section */
-		D10000000000000000000001 = {isa = PBXGroup; children = (D10000000000000000000002 /* Wexxxy */, B10000000000000000000013 /* README.md */, B10000000000000000000012 /* Products */,); sourceTree = "<group>"; };
+		D10000000000000000000001 = {isa = PBXGroup; children = (D10000000000000000000002 /* Wexxxy */, B10000000000000000000013 /* README.md */, D10000000000000000000003 /* Products */,); sourceTree = "<group>"; };
 		D10000000000000000000002 /* Wexxxy */ = {isa = PBXGroup; path = Wexxxy; sourceTree = "<group>"; children = (B10000000000000000000001 /* AppDelegate.swift */, B10000000000000000000002 /* Models.swift */, B10000000000000000000003 /* ChatStore.swift */, B10000000000000000000004 /* APIClient.swift */, B10000000000000000000005 /* GlassUI.swift */, B10000000000000000000006 /* SpeechInputController.swift */, B10000000000000000000007 /* ChatViewController.swift */, B10000000000000000000008 /* ChatsViewController.swift */, B10000000000000000000009 /* SettingsViewController.swift */, B10000000000000000000010 /* Assets.xcassets */, B10000000000000000000011 /* Info.plist */,); };
 		D10000000000000000000003 /* Products */ = {isa = PBXGroup; name = Products; sourceTree = "<group>"; children = (B10000000000000000000012 /* Wexxxy.app */,); };
 /* End PBXGroup section */
