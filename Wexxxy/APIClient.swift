@@ -30,7 +30,7 @@ final class APIClient {
         if !configuration.persona.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
             apiMessages.append(["role": "system", "content": configuration.persona])
         }
-        apiMessages + = messages.map { ["role": $0.role, "content": $0.content] }
+        apiMessages += messages.map { ["role": $0.role, "content": $0.content] }
         let body: [String: Any] = ["model": configuration.model, "messages": apiMessages]
         do { request.httpBody = try JSONSerialization.data(withJSONObject: body, options: []) }
         catch { completion(.failure(error)); return }
@@ -60,8 +60,8 @@ final class APIClient {
         var value = raw.trimmingCharacters(in: .whitespacesAndNewlines)
         while value.hasSuffix("/") { value.removeLast() }
         if value.hasSuffix("/chat/completions") { return URL(string: value) }
-        if value.hasSuffix("/v1") { value + = "/chat/completions" }
-        else { value + = "/v1/chat/completions" }
+        if value.hasSuffix("/v1") { value += "/chat/completions" }
+        else { value += "/v1/chat/completions" }
         return URL(string: value)
     }
 }
