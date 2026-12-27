@@ -57,7 +57,7 @@ final class IconView: UIView {
         switch kind {
         case .microphone:
             let capsule = CGRect(x: w*0.38, y: h*0.12, width: w*0.24, height: h*0.48)
-            context.addRoundedRect(in: capsule, cornerWidth: w*0.12, cornerHeight: w*0.12); context.strokePath()
+            context.addPath(UIBezierPath(roundedRect: capsule, cornerRadius: w*0.12).cgPath); context.strokePath()
             context.beginPath(); context.addArc(center: CGPoint(x:w/2,y:h*0.53), radius:w*0.29, startAngle:CGFloat.pi, endAngle:0, clockwise:false); context.strokePath()
             line([CGPoint(x:w/2,y:h*0.82),CGPoint(x:w/2,y:h*0.68)]); line([CGPoint(x:w*0.34,y:h*0.84),CGPoint(x:w*0.66,y:h*0.84)])
         case .search:
@@ -73,7 +73,7 @@ final class IconView: UIView {
         case .general:
             context.strokeEllipse(in:CGRect(x:w*0.13,y:h*0.13,width:w*0.74,height:h*0.74)); context.strokeEllipse(in:CGRect(x:w*0.34,y:h*0.34,width:w*0.32,height:h*0.32))
         case .vpn:
-            context.addRoundedRect(in:CGRect(x:w*0.20,y:h*0.40,width:w*0.60,height:h*0.45),cornerWidth:4,cornerHeight:4); context.strokePath(); context.beginPath(); context.addArc(center:CGPoint(x:w/2,y:h*0.41),radius:w*0.20,startAngle:CGFloat.pi,endAngle:0,clockwise:false); context.strokePath()
+            context.addPath(UIBezierPath(roundedRect:CGRect(x:w*0.20,y:h*0.40,width:w*0.60,height:h*0.45),cornerRadius:4).cgPath); context.strokePath(); context.beginPath(); context.addArc(center:CGPoint(x:w/2,y:h*0.41),radius:w*0.20,startAngle:CGFloat.pi,endAngle:0,clockwise:false); context.strokePath()
         case .plus:
             line([CGPoint(x:w*0.5,y:h*0.18),CGPoint(x:w*0.5,y:h*0.82)]); line([CGPoint(x:w*0.18,y:h*0.5),CGPoint(x:w*0.82,y:h*0.5)])
         case .chevron:
